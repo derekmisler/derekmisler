@@ -6,7 +6,7 @@ I work in TypeScript, React, and Go, and the work reaches past the UI: from sing
 
 ### How To Talk To Me
 - [derekmisler.com](https://derekmisler.com)
-- [derekmisler@gmail.com](mailto:derekmisler@gmail.com)
+- [hello@derekmisler.com](mailto:hello@derekmisler.com)
 - [linkedin.com/in/derekmisler](https://linkedin.com/in/derekmisler)
 
 ---
