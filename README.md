@@ -107,7 +107,7 @@ BFA, Graphic Design, Appalachian State University. Studied graphic design with a
   <dt>Observability & Ops</dt>
   <dd>Sigma, DataDog, Sentry, Structured Logging, Metrics & Dashboards</dd>
   <dt>Languages & Ecosystem</dt>
-  <dd>Go, Python, Remix, Astro, React Native, Redux Toolkit, Jotai</dd>
+  <dd>Go, Python, Java, Ruby, Rails, Django, Remix, Astro, React Native, Redux Toolkit, Jotai</dd>
   <dt>Design</dt>
   <dd>Figma, Tailwind CSS, Adobe Creative Cloud, Base Web, Shadcn/UI</dd>
 </dl>
