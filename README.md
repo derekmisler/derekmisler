@@ -13,7 +13,7 @@ I work in TypeScript, React, and Go, and the work reaches past the UI: from sing
 
 ### Highlights
 - Senior engineer at Docker working across team lines: led Gordon 2.0, Docker’s AI assistant for millions of Desktop users; sole front-end lead on AI Governance; creator of the agentic AI code review platform used by 100+ repositories; and author of the front-end monorepo’s twelve-month technical plan.
-- Sole owner of Docker’s Agent Catalog infrastructure: AWS S3 through Terraform, CI/CD, CloudFront invalidation, and Docker Hub publishing.
+- Sole owner of Docker’s cloud-native Agent Catalog infrastructure: AWS S3 through Terraform, CI/CD, CloudFront invalidation, and Docker Hub publishing.
 - Led Patreon’s migration to Next.js and a modern front-end platform, reducing LCP by 55% while preserving rollout safety and accessibility.
 - First front-end engineer and later Staff-level lead at Transfix, defining web + mobile architecture, shared libraries, and engineering standards.
 - Blend strong design craft (typography, layout, interaction) with 15+ years of engineering to ship inclusive, polished product surfaces reliably.
@@ -63,7 +63,7 @@ Feb 2024 to Present. [docker.com](https://www.docker.com)
 <summary><b>Staff Full-Stack/Mobile Engineer, Transfix</b> (Jan 2016 to Mar 2020)</summary>
 
 - First front-end engineer; established web and mobile architecture, rebuilding Android/iOS apps in React Native.
-- Evolved web stack from Rails to Aurelia to React/Redux; developed internal library for web, mobile, and shared NPM modules.
+- Evolved web stack from Rails to Aurelia to React/Redux; developed REST APIs, plus an internal library for web, mobile, and shared NPM modules.
 - Implemented CI/CD with CircleCI, defined linting/testing standards, and led creation of internal component library.
 - Rebuilt public site from WordPress to Jade templates, later migrating to 11ty.js.
 - Built a cross-functional team of engineers and designers; later worked heavily in the apps’ Java backend.
@@ -85,13 +85,13 @@ BFA, Graphic Design, Appalachian State University. Studied graphic design with a
 ### Core Skills
 <dl>
   <dt>Architecture & Platform</dt>
-  <dd>Front-End Architecture, Design Systems, Monorepo Architecture, Platform DX, API Design, Performance Optimization, Scalable UI Patterns</dd>
+  <dd>Front-End Architecture, Design Systems, Monorepo Architecture, Cloud-Native, REST API Design, Scalable UI Patterns, Platform DX, Performance Optimization, Distributed Systems</dd>
   <dt>Product & UX</dt>
   <dd>UI/UX Design, Responsive Design, Typography & Layout, Accessibility (WCAG), Interaction Design, Design Tokens, Visual Hierarchy</dd>
   <dt>AI & Agent Systems</dt>
-  <dd>Agentic AI Development, LLM Integration, Agent Orchestration, Prompt Engineering, Agent Security & Guardrails, AI-Powered Developer Tools</dd>
+  <dd>Agentic AI Development, LLM Integration, Agent Orchestration, Prompt Engineering, Agent Security & Guardrails, AI-Powered Developer Tools, Claude Code</dd>
   <dt>Quality & Delivery</dt>
-  <dd>Developer Experience, Prototyping, Testing Strategy, CI/CD Workflows, Observability-Driven Iteration, Production Readiness</dd>
+  <dd>Developer Experience, Prototyping, Testing Strategy, Design Reviews, CI/CD Workflows, Observability-Driven Iteration, Production Readiness</dd>
 </dl>
 
 ### Tools
@@ -101,7 +101,7 @@ BFA, Graphic Design, Appalachian State University. Studied graphic design with a
   <dt>Platform & Infra</dt>
   <dd>Docker, Nx, Monorepos, CI/CD, GitHub Actions, Cloudflare Workers, Terraform, AWS, CloudFront, S3, Telemetry Pipelines</dd>
   <dt>AI & Agents</dt>
-  <dd>OpenAI API, Claude API, Tool Calling, Agentic Workflows, LLM Orchestration, Prompt Engineering, Agent Security</dd>
+  <dd>OpenAI API, Claude API, Claude Code, Tool Calling, Agentic Workflows, LLM Orchestration, Prompt Engineering, Agent Security</dd>
   <dt>Dev Tooling & Quality</dt>
   <dd>Vite, Webpack, Jest, Vitest, React Testing Library, Playwright, Cypress, Storybook, Chromatic, Biome, ESLint, Prettier</dd>
   <dt>Observability & Ops</dt>
