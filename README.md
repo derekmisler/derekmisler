@@ -85,13 +85,13 @@ BFA, Graphic Design, Appalachian State University. Studied graphic design with a
 ### Core Skills
 <dl>
   <dt>Architecture & Platform</dt>
-  <dd>Front-End Architecture, Design Systems, Monorepo Architecture, Platform DX, REST API Design, Performance Optimization, Scalable UI Patterns</dd>
+  <dd>Front-End Architecture, Design Systems, Monorepo Architecture, Platform DX, REST API Design, Performance Optimization, Scalable UI Patterns, Distributed Systems</dd>
   <dt>Product & UX</dt>
   <dd>UI/UX Design, Responsive Design, Typography & Layout, Accessibility (WCAG), Interaction Design, Design Tokens, Visual Hierarchy</dd>
   <dt>AI & Agent Systems</dt>
-  <dd>Agentic AI Development, LLM Integration, Agent Orchestration, Prompt Engineering, Agent Security & Guardrails, AI-Powered Developer Tools</dd>
+  <dd>Agentic AI Development, LLM Integration, Agent Orchestration, Prompt Engineering, Agent Security & Guardrails, AI-Powered Developer Tools, Claude Code</dd>
   <dt>Quality & Delivery</dt>
-  <dd>Developer Experience, Prototyping, Testing Strategy, CI/CD Workflows, Observability-Driven Iteration, Production Readiness</dd>
+  <dd>Developer Experience, Prototyping, Testing Strategy, Design Reviews, CI/CD Workflows, Observability-Driven Iteration, Production Readiness</dd>
 </dl>
 
 ### Tools
@@ -101,7 +101,7 @@ BFA, Graphic Design, Appalachian State University. Studied graphic design with a
   <dt>Platform & Infra</dt>
   <dd>Docker, Nx, Monorepos, CI/CD, GitHub Actions, Cloudflare Workers, Terraform, AWS, CloudFront, S3, Telemetry Pipelines</dd>
   <dt>AI & Agents</dt>
-  <dd>OpenAI API, Claude API, Tool Calling, Agentic Workflows, LLM Orchestration, Prompt Engineering, Agent Security</dd>
+  <dd>OpenAI API, Claude API, Claude Code, Tool Calling, Agentic Workflows, LLM Orchestration, Prompt Engineering, Agent Security</dd>
   <dt>Dev Tooling & Quality</dt>
   <dd>Vite, Webpack, Jest, Vitest, React Testing Library, Playwright, Cypress, Storybook, Chromatic, Biome, ESLint, Prettier</dd>
   <dt>Observability & Ops</dt>
