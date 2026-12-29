@@ -1,6 +1,6 @@
 # Derek Misler
 ## Full-stack engineer and front-end specialist building AI governance and agent tooling at Docker.
-I work in TypeScript, React, and Go, and the work reaches past the UI: from single sign-on in Go across four repos owned by other teams to the AI code review that runs on 100+ repositories. 15+ years shipping production systems, setting technical direction across teams. The design background never left: a BFA in graphic design still shapes how I approach typography, layout, and visual hierarchy.
+I work in TypeScript, React, and Go, and the work reaches past the UI: from single sign-on in Go across four repos owned by other teams to the agentic code review that runs on 100+ repositories. 15+ years shipping production systems, setting technical direction across teams. The design background never left: a BFA in graphic design still shapes how I approach typography, layout, and visual hierarchy.
 
 ---
 
@@ -12,8 +12,8 @@ I work in TypeScript, React, and Go, and the work reaches past the UI: from sing
 ---
 
 ### Highlights
-- Senior engineer at Docker working across team lines: led Gordon 2.0, Docker’s AI assistant for millions of Desktop users; sole front-end lead on AI Governance; creator of the AI code review platform used by 100+ repositories; and author of the front-end monorepo’s twelve-month technical plan.
-- Sole owner of Docker’s Agent Catalog infrastructure: S3 through Terraform, CI/CD, CloudFront invalidation, and Docker Hub publishing.
+- Senior engineer at Docker working across team lines: led Gordon 2.0, Docker’s AI assistant for millions of Desktop users; sole front-end lead on AI Governance; creator of the agentic AI code review platform used by 100+ repositories; and author of the front-end monorepo’s twelve-month technical plan.
+- Sole owner of Docker’s Agent Catalog infrastructure: AWS S3 through Terraform, CI/CD, CloudFront invalidation, and Docker Hub publishing.
 - Led Patreon’s migration to Next.js and a modern front-end platform, reducing LCP by 55% while preserving rollout safety and accessibility.
 - First front-end engineer and later Staff-level lead at Transfix, defining web + mobile architecture, shared libraries, and engineering standards.
 - Blend strong design craft (typography, layout, interaction) with 15+ years of engineering to ship inclusive, polished product surfaces reliably.
@@ -24,7 +24,7 @@ Feb 2024 to Present. [docker.com](https://www.docker.com)
 
 - Embedded with Docker’s AI Governance team as the sole front-end lead on one of the company’s top priorities, supporting a major enterprise contract. Ramped on an unfamiliar codebase in days, took ownership of the blocking workstream, and moved the team from behind schedule to ahead of it while coaching its junior front-end engineer.
 - Without any mandate, mapped ownership across the entire docker/frontends monorepo after its framework package lost its owner, surfacing single-engineer risk on security-critical auth and IAM surfaces, then wrote a five-phase, twelve-month technical plan targeting 15 to 25 engineer-hours a week of structural debt. Leadership responded by creating a Front-end Web Platform Chapter of senior engineers from several teams, which I help run.
-- Created and rolled out docker-agent-action (Docker’s AI-assisted PR review platform) across 100+ repositories, shepherding 60+ migration PRs; hardened its security (org app token, an OIDC fix for every caller repo), open-sourced it under Apache 2.0, and built self-serve onboarding so any team can adopt it without manual setup.
+- Built docker-agent-action (Docker’s agentic PR review platform) zero-to-one and rolled it out across 100+ repositories, shepherding 60+ migration PRs; hardened its security (org app token, an OIDC fix for every caller repo), open-sourced it under Apache 2.0, and built self-serve onboarding so any team can adopt it without manual setup.
 - Led Gordon 2.0, Docker’s AI assistant for millions of Desktop users; its performance patterns became the team’s standard. On Docker Hub, built its shared drawer, cross-subdomain sessions, and token usage limits.
 - Tech lead on Docker’s agent app (Electron, monorepo, CI/CD, design system integration, test infrastructure); its shadcn + Tailwind proof of concept influenced the design system team’s choice of Radix UI, which settled a company-wide component framework debate.
 - Shipped single sign-on from Docker Hub into Docker’s agent platform: a Go session reader (HMAC, AES-GCM, JWT verification) with a fallback path that cannot regress sign-in, plus infrastructure changes in four repos owned by other teams.
@@ -62,7 +62,7 @@ Feb 2024 to Present. [docker.com](https://www.docker.com)
 <details>
 <summary><b>Staff Full-Stack/Mobile Engineer, Transfix</b> (Jan 2016 to Mar 2020)</summary>
 
-- First front-end engineer; established web and mobile architecture, rebuilding Android/iOS apps in React Native.
+- First front-end engineer; established web and mobile architecture, rebuilding Android/iOS apps in React Native, and built a cross-functional team of engineers and designers.
 - Evolved web stack from Rails to Aurelia to React/Redux; developed internal library for web, mobile, and shared NPM modules.
 - Implemented CI/CD with CircleCI, defined linting/testing standards, and led creation of internal component library.
 - Rebuilt public site from WordPress to Jade templates, later migrating to 11ty.js.
@@ -87,9 +87,9 @@ BFA, Graphic Design, Appalachian State University. Studied graphic design with a
   <dt>Architecture & Platform</dt>
   <dd>Front-End Architecture, Design Systems, Monorepo Architecture, Platform DX, API Design, Performance Optimization, Scalable UI Patterns</dd>
   <dt>Product & UX</dt>
-  <dd>UI/UX Design, Responsive Design, Typography & Layout, Accessibility (WCAG), Interaction Design, Design Tokens, Visual Hierarchy</dd>
+  <dd>UI/UX Design, Responsive Design, Typography & Layout, Accessibility (WCAG), Interaction Design, Prototyping, Design Tokens, Visual Hierarchy</dd>
   <dt>AI & Agent Systems</dt>
-  <dd>AI Agent Development, LLM Integration, Agent Orchestration, Prompt Engineering, Agent Security & Guardrails, AI-Powered Developer Tools</dd>
+  <dd>Agentic AI Development, LLM Integration, Agent Orchestration, Prompt Engineering, Agent Security & Guardrails, AI-Powered Developer Tools</dd>
   <dt>Quality & Delivery</dt>
   <dd>Developer Experience, Testing Strategy, CI/CD Workflows, Observability-Driven Iteration, Production Readiness</dd>
 </dl>
@@ -99,9 +99,9 @@ BFA, Graphic Design, Appalachian State University. Studied graphic design with a
   <dt>Core Stack</dt>
   <dd>TypeScript, JavaScript, React, Next.js, Electron, Node.js, Web Components</dd>
   <dt>Platform & Infra</dt>
-  <dd>Docker, Nx, Monorepos, CI/CD, GitHub Actions, Cloudflare Workers, Terraform, CloudFront, S3, Telemetry Pipelines</dd>
+  <dd>Docker, Nx, Monorepos, CI/CD, GitHub Actions, Cloudflare Workers, Terraform, AWS, CloudFront, S3, Telemetry Pipelines</dd>
   <dt>AI & Agents</dt>
-  <dd>OpenAI API, Claude API, Tool Calling, Agent Workflows, LLM Orchestration, Prompt Engineering, Agent Security</dd>
+  <dd>OpenAI API, Claude API, Tool Calling, Agentic Workflows, LLM Orchestration, Prompt Engineering, Agent Security</dd>
   <dt>Dev Tooling & Quality</dt>
   <dd>Vite, Webpack, Jest, Vitest, React Testing Library, Playwright, Cypress, Storybook, Chromatic, Biome, ESLint, Prettier</dd>
   <dt>Observability & Ops</dt>
