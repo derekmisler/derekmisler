@@ -13,7 +13,7 @@ I work in TypeScript, React, and Go, and the work reaches past the UI: from sing
 
 ### Highlights
 - Senior engineer at Docker working across team lines: led Gordon 2.0, Docker’s AI assistant for millions of Desktop users; sole front-end lead on AI Governance; creator of the agentic AI code review platform used by 100+ repositories; and author of the front-end monorepo’s twelve-month technical plan.
-- Sole owner of Docker’s Agent Catalog infrastructure: AWS S3 through Terraform, CI/CD, CloudFront invalidation, and Docker Hub publishing.
+- Sole owner of Docker’s cloud-native Agent Catalog infrastructure: AWS S3 through Terraform, CI/CD, CloudFront invalidation, and Docker Hub publishing.
 - Led Patreon’s migration to Next.js and a modern front-end platform, reducing LCP by 55% while preserving rollout safety and accessibility.
 - First front-end engineer and later Staff-level lead at Transfix, defining web + mobile architecture, shared libraries, and engineering standards.
 - Blend strong design craft (typography, layout, interaction) with 15+ years of engineering to ship inclusive, polished product surfaces reliably.
@@ -85,7 +85,7 @@ BFA, Graphic Design, Appalachian State University. Studied graphic design with a
 ### Core Skills
 <dl>
   <dt>Architecture & Platform</dt>
-  <dd>Front-End Architecture, Design Systems, Monorepo Architecture, Platform DX, REST API Design, Performance Optimization, Scalable UI Patterns, Distributed Systems</dd>
+  <dd>Front-End Architecture, Design Systems, Monorepo Architecture, Cloud-Native, REST API Design, Scalable UI Patterns, Platform DX, Performance Optimization, Distributed Systems</dd>
   <dt>Product & UX</dt>
   <dd>UI/UX Design, Responsive Design, Typography & Layout, Accessibility (WCAG), Interaction Design, Design Tokens, Visual Hierarchy</dd>
   <dt>AI & Agent Systems</dt>
