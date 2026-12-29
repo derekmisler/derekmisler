@@ -63,7 +63,7 @@ Feb 2024 to Present. [docker.com](https://www.docker.com)
 <summary><b>Staff Full-Stack/Mobile Engineer, Transfix</b> (Jan 2016 to Mar 2020)</summary>
 
 - First front-end engineer; established web and mobile architecture, rebuilding Android/iOS apps in React Native.
-- Evolved web stack from Rails to Aurelia to React/Redux; developed internal library for web, mobile, and shared NPM modules.
+- Evolved web stack from Rails to Aurelia to React/Redux; developed REST APIs, plus an internal library for web, mobile, and shared NPM modules.
 - Implemented CI/CD with CircleCI, defined linting/testing standards, and led creation of internal component library.
 - Rebuilt public site from WordPress to Jade templates, later migrating to 11ty.js.
 - Built a cross-functional team of engineers and designers; later worked heavily in the apps’ Java backend.
@@ -85,7 +85,7 @@ BFA, Graphic Design, Appalachian State University. Studied graphic design with a
 ### Core Skills
 <dl>
   <dt>Architecture & Platform</dt>
-  <dd>Front-End Architecture, Design Systems, Monorepo Architecture, Platform DX, API Design, Performance Optimization, Scalable UI Patterns</dd>
+  <dd>Front-End Architecture, Design Systems, Monorepo Architecture, Platform DX, REST API Design, Performance Optimization, Scalable UI Patterns</dd>
   <dt>Product & UX</dt>
   <dd>UI/UX Design, Responsive Design, Typography & Layout, Accessibility (WCAG), Interaction Design, Design Tokens, Visual Hierarchy</dd>
   <dt>AI & Agent Systems</dt>
